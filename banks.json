@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "countries": {
+    "GH": {
+      "name": "Ghana",
+      "banks": [
+        {
+          "code": "030100",
+          "name": "Absa Bank Ghana Ltd",
+          "short": "Absa",
+          "category": "bank",
+          "website": "https://www.absa.com.gh",
+          "logo": "logos/gh/banks/030100.webp"
+        },
+        {
+          "code": "280100",
+          "name": "Access Bank (Ghana) PLC",
+          "short": "Access",
+          "category": "bank",
+          "website": "https://ghana.accessbankplc.com",
+          "logo": "logos/gh/banks/280100.webp"
+        },
+        {
+          "code": "300345",
+          "name": "Adehyeman Savings and Loans LTD",
+          "short": "Adehyeman",
+          "category": "savings_and_loans",
+          "website": "https://www.adehyeman.com",
+          "logo": "logos/gh/banks/300345.webp"
+        },
+        {
+          "code": "300341",
+          "name": "Affinity Ghana Savings and Loans",
+          "short": "Affinity",
+          "category": "savings_and_loans",
+          "website": "https://www.affinityafrica.com",
+          "logo": "logos/gh/banks/300341.webp"
+        },
+        {
+          "code": "080100",
+          "name": "Agricultural Development Bank PLC",
+          "short": "ADB",
+          "category": "bank",
+          "website": "https://agricbank.com",
+          "logo": "logos/gh/banks/080100.webp"
+        },
+        {
+          "code": "070101",
+          "name": "ARB Apex Bank",
+          "short": "ARB Apex",
+          "category": "rural_bank_apex",
+          "website": "https://apexbank.com.gh",
+          "logo": null
+        },
+        {
+          "code": "210100",
+          "name": "Bank of Africa Ghana",
+          "short": "BOA",
+          "category": "bank",
+          "website": "https://boaghana.com",
+          "logo": "logos/gh/banks/210100.webp"
+        },
+        {
+          "code": "300335",
+          "name": "Best Point Savings & Loans",
+          "short": "Best Point",
+          "category": "savings_and_loans",
+          "website": "https://www.bestpointgh.com",
+          "logo": "logos/gh/banks/300335.webp"
+        },
+        {
+          "code": "140100",
+          "name": "CAL Bank Limited",
+          "short": "CalBank",
+          "category": "bank",
+          "website": "https://calbank.net",
+          "logo": "logos/gh/banks/140100.webp"
+        },
+        {
+          "code": "340100",
+          "name": "Consolidated Bank Ghana Limited",
+          "short": "CBG",
+          "category": "bank",
+          "website": "https://cbg.com.gh",
+          "logo": "logos/gh/banks/340100.webp"
+        },
+        {
+          "code": "130100",
+          "name": "Ecobank Ghana Limited",
+          "short": "Ecobank",
+          "category": "bank",
+          "website": "https://www.ecobank.com",
+          "logo": "logos/gh/banks/130100.webp"
+        },
+        {
+          "code": "200100",
+          "name": "FBNBank Ghana Limited",
+          "short": "FBN",
+          "category": "bank",
+          "website": "https://fbnbankghana.com",
+          "logo": "logos/gh/banks/200100.webp"
+        },
+        {
+          "code": "240100",
+          "name": "Fidelity Bank Ghana Limited",
+          "short": "Fidelity",
+          "category": "bank",
+          "website": "https://www.fidelitybank.com.gh",
+          "logo": "logos/gh/banks/240100.webp"
+        },
+        {
+          "code": "170100",
+          "name": "First Atlantic Bank Limited",
+          "short": "First Atlantic",
+          "category": "bank",
+          "website": "https://firstatlanticbank.com.gh",
+          "logo": "logos/gh/banks/170100.webp"
+        },
+        {
+          "code": "330100",
+          "name": "First National Bank Ghana Limited",
+          "short": "FNB",
+          "category": "bank",
+          "website": "https://www.firstnationalbank.com.gh",
+          "logo": "logos/gh/banks/330100.webp"
+        },
+        {
+          "code": "040100",
+          "name": "GCB Bank Limited",
+          "short": "GCB",
+          "category": "bank",
+          "website": "https://www.gcb.com.gh",
+          "logo": "logos/gh/banks/040100.webp"
+        },
+        {
+          "code": "230100",
+          "name": "Guaranty Trust Bank (Ghana) Limited",
+          "short": "GTBank",
+          "category": "bank",
+          "website": "https://www.gtbghana.com",
+          "logo": "logos/gh/banks/230100.webp"
+        },
+        {
+          "code": "050100",
+          "name": "National Investment Bank Limited",
+          "short": "NIB",
+          "category": "bank",
+          "website": "https://nib.com.gh",
+          "logo": "logos/gh/banks/050100.webp"
+        },
+        {
+          "code": "360100",
+          "name": "OmniBSIC Bank Ghana Limited",
+          "short": "OmniBSIC",
+          "category": "bank",
+          "website": "https://www.omnibsic.com.gh",
+          "logo": "logos/gh/banks/360100.webp"
+        },
+        {
+          "code": "180100",
+          "name": "Prudential Bank Limited",
+          "short": "Prudential",
+          "category": "bank",
+          "website": "https://www.prudentialbank.com.gh",
+          "logo": "logos/gh/banks/180100.webp"
+        },
+        {
+          "code": "110100",
+          "name": "Republic Bank (GH) Limited",
+          "short": "Republic",
+          "category": "bank",
+          "website": "https://www.republicghana.com",
+          "logo": "logos/gh/banks/110100.webp"
+        },
+        {
+          "code": "300361",
+          "name": "Services Integrity Savings and Loans",
+          "short": "SISL",
+          "category": "savings_and_loans",
+          "website": "https://sigsl.com",
+          "logo": null
+        },
+        {
+          "code": "240092",
+          "name": "Sinapi ABA Savings And Loans",
+          "short": "Sinapi Aba",
+          "category": "savings_and_loans",
+          "website": "https://sinapiaba.com",
+          "logo": "logos/gh/banks/240092.webp"
+        },
+        {
+          "code": "090100",
+          "name": "Société Générale Ghana Limited",
+          "short": "Société Générale",
+          "category": "bank",
+          "website": "https://societegenerale.com.gh",
+          "logo": "logos/gh/banks/090100.webp"
+        },
+        {
+          "code": "190100",
+          "name": "Stanbic Bank Ghana Limited",
+          "short": "Stanbic",
+          "category": "bank",
+          "website": "https://www.stanbicbank.com.gh",
+          "logo": "logos/gh/banks/190100.webp"
+        },
+        {
+          "code": "020100",
+          "name": "Standard Chartered Bank Ghana Limited",
+          "short": "StanChart",
+          "category": "bank",
+          "website": "https://www.sc.com",
+          "logo": "logos/gh/banks/020100.webp"
+        },
+        {
+          "code": "060100",
+          "name": "United Bank for Africa Ghana Limited",
+          "short": "UBA",
+          "category": "bank",
+          "website": "https://www.ubaghana.com",
+          "logo": "logos/gh/banks/060100.webp"
+        },
+        {
+          "code": "100100",
+          "name": "Universal Merchant Bank Ghana Limited",
+          "short": "UMB",
+          "category": "bank",
+          "website": "https://myumbbank.com",
+          "logo": "logos/gh/banks/100100.webp"
+        },
+        {
+          "code": "120100",
+          "name": "Zenith Bank Ghana",
+          "short": "Zenith",
+          "category": "bank",
+          "website": "https://www.zenithbank.com.gh",
+          "logo": "logos/gh/banks/120100.webp"
+        }
+      ],
+      "momo": [
+        {
+          "id": "mtn",
+          "name": "MTN",
+          "wallet": "MTN MoMo",
+          "paystack": "MTN",
+          "colour": "#FFCB05",
+          "text": "#1A1A1A",
+          "initials": "MTN",
+          "logo": "logos/gh/momo/mtn.webp"
+        },
+        {
+          "id": "telecel",
+          "name": "Telecel",
+          "wallet": "Telecel Cash",
+          "paystack": "VOD",
+          "colour": "#E30613",
+          "text": "#FFFFFF",
+          "initials": "TCL",
+          "logo": null
+        },
+        {
+          "id": "airteltigo",
+          "name": "AirtelTigo",
+          "wallet": "AirtelTigo Money",
+          "paystack": "ATL",
+          "colour": "#C8102E",
+          "text": "#FFFFFF",
+          "initials": "AT",
+          "logo": "logos/gh/momo/airteltigo.webp"
+        }
+      ]
+    }
+  }
+}
