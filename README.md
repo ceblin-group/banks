@@ -37,7 +37,7 @@ An app that may be offline shows the bank's initials (or the network's colour ti
 - Tag a release: `v1.x.y` for additions (apps get it within a day, jsDelivr's cache), `v2.0.0`
   only when paths or fields change, and update the apps' `@1` to `@2` then.
 
-Still missing: ARB Apex Bank's logo.
+Every bank and network in the list has its logo.
 
 ## The logos
 
