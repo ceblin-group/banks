@@ -190,8 +190,8 @@
         },
         {
           "code": "090100",
-          "name": "Société Générale Ghana Limited",
-          "short": "Société Générale",
+          "name": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Ghana Limited",
+          "short": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
           "category": "bank",
           "website": "https://societegenerale.com.gh",
           "logo": "logos/gh/banks/090100.webp"
@@ -256,7 +256,7 @@
           "colour": "#E30613",
           "text": "#FFFFFF",
           "initials": "TCL",
-          "logo": null
+          "logo": "logos/gh/momo/telecel.webp"
         },
         {
           "id": "airteltigo",
